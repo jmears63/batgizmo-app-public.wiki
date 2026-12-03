@@ -1,5 +1,7 @@
 Bring Your Own Model (BYOM) is a feature that allows custom classifiers based on Google's LiteRT to be imported into the BatGizmo app and used for classifying calls in live and viewed spectrograms. 
 
+As an example, see the [BYOM file created by the AnuraPAM project at Hochschule für Technik und Wirtschaft Dresden](https://zenodo.org/records/24119698), which contains a classifier for frogs and toads. The full paper is [here](https://www.researchgate.net/publication/417176165_From_calls_to_conservation_AnuraPAM_a_ready-to-use_acoustic_classifier_for_Central_European_anurans).
+
 ## Requirements
 
 You can use your model with BYOM if it satisfies these criteria:
